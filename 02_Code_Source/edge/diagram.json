@@ -1,0 +1,282 @@
+{
+  "version": 1,
+  "author": "Equipe 09 - M2 I2A UMBB",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-devkit-c-v4",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "chip-ads1115",
+      "id": "ads",
+      "top": -20,
+      "left": 230,
+      "attrs": {}
+    },
+    {
+      "type": "board-ssd1306",
+      "id": "oled",
+      "top": -150,
+      "left": 210,
+      "attrs": {
+        "i2cAddress": "0x3c"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "potV",
+      "top": -60,
+      "left": 400,
+      "attrs": {
+        "value": "590"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "potI",
+      "top": 60,
+      "left": 400,
+      "attrs": {
+        "value": "155"
+      }
+    },
+    {
+      "type": "wokwi-ds18b20",
+      "id": "temp",
+      "top": 140,
+      "left": 240,
+      "attrs": {
+        "temperature": "25"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rpu",
+      "top": 230,
+      "left": 150,
+      "attrs": {
+        "value": "4700"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btnRun",
+      "top": 240,
+      "left": -150,
+      "attrs": {
+        "color": "green",
+        "label": "Demarrer/Arreter"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btnRst",
+      "top": 240,
+      "left": -30,
+      "attrs": {
+        "color": "red",
+        "label": "RAZ"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "load",
+      "top": 80,
+      "left": -130,
+      "attrs": {
+        "color": "yellow",
+        "label": "CHARGE"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rled",
+      "top": 160,
+      "left": -120,
+      "attrs": {
+        "value": "220"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "esp:TX",
+      "$serialMonitor:RX",
+      "",
+      []
+    ],
+    [
+      "esp:RX",
+      "$serialMonitor:TX",
+      "",
+      []
+    ],
+    [
+      "ads:VCC",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "ads:GND",
+      "esp:GND.2",
+      "black",
+      []
+    ],
+    [
+      "ads:ADDR",
+      "esp:GND.2",
+      "black",
+      []
+    ],
+    [
+      "ads:SDA",
+      "esp:21",
+      "green",
+      []
+    ],
+    [
+      "ads:SCL",
+      "esp:22",
+      "blue",
+      []
+    ],
+    [
+      "oled:VCC",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "oled:GND",
+      "esp:GND.2",
+      "black",
+      []
+    ],
+    [
+      "oled:SDA",
+      "esp:21",
+      "green",
+      []
+    ],
+    [
+      "oled:SCL",
+      "esp:22",
+      "blue",
+      []
+    ],
+    [
+      "potV:VCC",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "potV:GND",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "potV:SIG",
+      "ads:A0",
+      "orange",
+      []
+    ],
+    [
+      "potI:VCC",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "potI:GND",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "potI:SIG",
+      "ads:A1",
+      "orange",
+      []
+    ],
+    [
+      "temp:VCC",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "temp:GND",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "temp:DQ",
+      "esp:4",
+      "purple",
+      []
+    ],
+    [
+      "rpu:1",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "rpu:2",
+      "esp:4",
+      "purple",
+      []
+    ],
+    [
+      "btnRun:1.l",
+      "esp:18",
+      "green",
+      []
+    ],
+    [
+      "btnRun:2.l",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "btnRst:1.l",
+      "esp:19",
+      "green",
+      []
+    ],
+    [
+      "btnRst:2.l",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "load:A",
+      "rled:1",
+      "yellow",
+      []
+    ],
+    [
+      "rled:2",
+      "esp:26",
+      "yellow",
+      []
+    ],
+    [
+      "load:C",
+      "esp:GND.1",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {}
+}
