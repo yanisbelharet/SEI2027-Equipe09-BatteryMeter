@@ -1,0 +1,27 @@
+Extrait de resultat_fog.txt (lignes de progression du telechargement retirees)
+
+Test machine Fog Equipe 09 - 05/12/2026  0:57:53,06
+[1] Docker
+client 29.0.1 / serveur 29.0.1 linux
+Docker Compose version v2.40.3-desktop.1
+[2] Demarrage de Mosquitto
+ mosquitto Pulling
+ mosquitto Pulled
+ Network equipe09_fog_default  Creating
+ Network equipe09_fog_default  Created
+ Container equipe09_mosquitto  Creating
+ Container equipe09_mosquitto  Created
+ Container equipe09_mosquitto  Starting
+ Container equipe09_mosquitto  Started
+[3] Message publie puis relu
+MESSAGE_OK
+[4] Etat du conteneur
+NAME                 IMAGE                 COMMAND                  SERVICE     CREATED          STATUS          PORTS
+equipe09_mosquitto   eclipse-mosquitto:2   "/docker-entrypoint.…"   mosquitto   41 seconds ago   Up 24 seconds   127.0.0.1:1883->1883/tcp
+ Container equipe09_mosquitto  Stopping
+ Container equipe09_mosquitto  Stopped
+ Container equipe09_mosquitto  Removing
+ Container equipe09_mosquitto  Removed
+ Network equipe09_fog_default  Removing
+ Network equipe09_fog_default  Removed
+RESULTAT: REUSSI

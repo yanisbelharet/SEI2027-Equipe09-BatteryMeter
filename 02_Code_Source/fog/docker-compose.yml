@@ -1,0 +1,9 @@
+# Machine Fog - test de l'environnement (Jalon 2, tache 2.3)
+services:
+  mosquitto:
+    image: eclipse-mosquitto:2
+    container_name: equipe09_mosquitto
+    ports:
+      - "127.0.0.1:1883:1883"   # accessible uniquement depuis ce PC
+    volumes:
+      - ./mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
