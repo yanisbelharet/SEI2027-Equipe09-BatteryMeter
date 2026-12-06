@@ -26,12 +26,6 @@ Simulation Wokwi (projet public) : https://wokwi.com/projects/482521322292156417
 
 Demarrage : voir `02_Code_Source/edge/README.md`.
 
-## Travaux reutilises
+## Usage de l'IA
 
-Le principe de mesure vient du banc de D. Ghannai (IGEE, Universite de Boumerdes) et du code
-`Battery_C_meter_V1.0` (ELECTROHACK_LAB). Leur code n'est pas inclus ici ; le firmware ESP32 a ete reecrit.
-
-## Usage d'outils d'IA (declaration)
-
-Claude (Anthropic) a ete utilise pour l'analyse des documents, la redaction, la programmation
-(firmware, composant ADS1115, schema Wokwi), les essais en simulation et la mise en place de ce depot.
+Outils d'IA utilises : ChatGPT et Claude.

@@ -2,10 +2,6 @@
  * Equipe 09 - M2 I2A, UMBB - Systemes Embarques et IoT 2026-2027
  * Battery Capacity Meter AIoT - Jalon 2 : noeud Edge (ESP32 + FreeRTOS)
  *
- * Origine du principe de mesure (charge active + ADS1115 + shunt 1 ohm) :
- * banc "Battery Capacity Meter" de D. Ghannai (IGEE, Universite de Boumerdes),
- * dont le code porte la mention ELECTROHACK_LAB. Ce firmware ESP32 est reecrit.
- *
  * Taches    : Acquisition (10 Hz) -> Traitement -> Communication ; Affichage
  * Echanges  : files qRaw, qSample, qCmd ; mutex I2C et mutex d'etat
  * Temps reel: timer periodique 100 ms + interruption des boutons

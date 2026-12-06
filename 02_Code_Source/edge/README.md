@@ -67,13 +67,6 @@ extrait de donnees dans `04_Donnees/` (`telemetrie_simulation.csv`).
 - Les durees mesurees en simulation sont indicatives et different d'une carte reelle.
 - Aucune mesure sur batterie reelle n'a ete faite avec ce firmware.
 
-## Origine
+## Usage de l'IA
 
-Le montage materiel de reference vient du banc de D. Ghannai (IGEE, Boumerdes) et du code
-`Battery_C_meter_V1.0` (ecran d'accueil « ELECTROHACK_LAB ») pour Wemos D1 Mini.
-Le firmware ESP32 de ce dossier a ete reecrit.
-
-## Usage d'outils d'IA (declaration)
-
-Claude (Anthropic) a ete utilise pour rediger le firmware, le modele de composant ADS1115,
-le schema Wokwi et ce fichier, et pour executer les essais en simulation.
+Outils d'IA utilises : ChatGPT et Claude.
